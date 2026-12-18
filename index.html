@@ -1,362 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ali Ahmad | Professional Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ali Ahmad — Software Developer interested in AI, research and practical technology.">
+    <title>Ali Ahmad | Software & AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <header class="header">
-    <nav class="nav container">
-      <a href="#" class="logo">Ali Ahmad</a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="nav-toggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero reveal reveal-delay-1">
-      <div class="container hero-inner">
-        <div class="hero-layout">
-          <div class="hero-main">
-            <p class="hero-label">BSCS (IT) · Software Engineering · AI & Cloud</p>
-            <h1 class="hero-title">Building reliable software with a strong CS foundation.</h1>
-            <p class="hero-tagline">
-              Final-year BSCS (IT) student with hands-on experience in web development, IT support, and AWS cloud.
-              Focused on creating practical, user-centered solutions backed by solid theoretical understanding.
-            </p>
-            <div class="hero-quick-meta">
-              <div>
-                <span class="meta-label">Current Status</span>
-                <span class="meta-value">BSCS (IT), UCP · CGPA 3.28</span>
-              </div>
-              <div>
-                <span class="meta-label">Interests</span>
-                <span class="meta-value">Software Engineering · Web · AI · Cloud</span>
-              </div>
-            </div>
-            <div class="hero-cta">
-              <a href="#contact" class="btn btn-primary">Get in Touch</a>
-              <a href="#experience" class="btn btn-outline">View Experience</a>
-            </div>
-          </div>
-          <aside class="hero-aside">
-            <div class="profile-card reveal reveal-delay-2">
-              <div class="profile-avatar-wrap">
-                <div class="profile-avatar-ring">
-                  <img
-                    class="profile-avatar"
-                    src="assets/profile.jpg"
-                    alt="Ali Ahmad portrait"
-                  />
+    <header class="header">
+        <nav class="container nav"><a class="brand" href="#home">Ali Ahmad </a>
+            <div class="navlinks"><a href="#work">Work</a><a href="#experience">Experience</a><a
+                    href="#education">Education</a><a href="#contact">Contact</a></div>
+        </nav>
+    </header>
+    <main id="home">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">SOFTWARE · AI · RESEARCH</p>
+                    <h1>Hi, I’m Ali Ahmad.<br><span>I build useful things with technology.</span></h1>
+                    <p class="intro">I studied Computer Science (IT) and enjoy working on software, AI, and research
+                        projects. My experience includes web development, medical imaging, and IoT systems.</p>
+                    <div class="hero-actions"><a href="mailto:aliahmaddev61@gmail.com">Get in touch ↗</a><a
+                            class="plain-link" href="cv/Ali_Ahmad.pdf" download>Download CV ↓</a></div>
+                    <div class="social-links"><a href="https://github.com/aliahmad-gif" target="_blank"
+                            rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/ali-ahmad-91a7972a2"
+                            target="_blank" rel="noopener">LinkedIn ↗</a></div>
                 </div>
-              </div>
-              <p class="profile-name">Ali Ahmad</p>
-              <p class="profile-role">BSCS (IT) · Software & Web Developer</p>
-              <ul class="profile-list">
-                <li><span>Location</span>Lahore, Pakistan</li>
-                <li><span>Email</span><a href="mailto:aliahmaddev61@gmail.com">aliahmaddev61@gmail.com</a></li>
-                <li><span>Phone</span><a href="tel:+923046161128">+92 304 6161128</a></li>
-              </ul>
-              <p class="profile-note">Open to internships and entry-level software / web engineering roles.</p>
+                <aside class="profile"><img src="profile picture.jpeg" alt="Ali Ahmad profile photo"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+                    <div class="photo-fallback">AA</div>
+                    <h2>Ali Ahmad</h2>
+                    <p>Lahore, Pakistan</p>
+                    <div class="profile-meta"><span>BS Computer Science (IT)</span><span>CGPA 3.32 / 4.00</span></div>
+                </aside>
             </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section reveal">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">About</h2>
-          <p class="section-kicker">Quick snapshot of who I am and what I bring.</p>
-        </div>
-        <div class="about-grid">
-          <div class="about-content">
-            <p class="about-lead">
-              Motivated BSCS (IT) student with a strong mix of theory and practice in software engineering, algorithms, AI, and cloud.
-            </p>
-            <p>
-              Through my coursework at the University of Central Punjab and internships in web development and IT support,
-              I have worked with real users, real constraints, and real deadlines. I enjoy translating requirements into
-              clean, maintainable solutions and iterating based on feedback.
-            </p>
-            <p>
-              I am particularly interested in roles where I can combine <strong>software engineering</strong>,
-              <strong>web development</strong>, and <strong>cloud technologies</strong> while continuing to grow my
-              skills in <strong>AI</strong> and <strong>data-driven systems</strong>.
-            </p>
-          </div>
-          <aside class="about-aside">
-            <ul class="about-meta">
-              <li><span>Degree</span>BSCS (IT), University of Central Punjab</li>
-              <li><span>Current CGPA</span>3.28 / 4.00</li>
-              <li><span>Languages</span>English, Urdu, Punjabi</li>
-              <li><span>Interests</span>Software Engineering, AI, Cloud, Web</li>
-            </ul>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section id="education" class="section section-alt reveal">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Education</h2>
-          <p class="section-kicker">Strong academic base in core computer science.</p>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <h3>BSCS (IT)</h3>
-              <p class="timeline-org">University of Central Punjab · HEC Affiliated</p>
-              <p class="timeline-meta">2022 – 2026 · CGPA 3.28 / 4.00</p>
-              <p class="timeline-tags">
-                Key Courses: Data Structures & Algorithms, Database Systems, Operating Systems, Web Development,
-                Artificial Intelligence, Cloud Computing, Compiler Construction, NLP, Numerical Computing.
-              </p>
+        </section>
+        <section class="education-band" id="education">
+            <div class="container">
+                <div class="band-heading">
+                    <p class="eyebrow">BACKGROUND & RECOGNITION</p>
+                    <h2>Education, poster & activities</h2>
+                </div>
+                <div class="band-grid">
+                    <article class="band-card education-card"><span class="mini-label">EDUCATION</span>
+                        <h3>BS Computer Science (IT)</h3>
+                        <p>University of Central Punjab, Lahore · 2022–2026</p><strong>CGPA 3.32 / 4.00</strong>
+                        <p class="small-copy">Relevant study: AI, NLP, Data Structures, Databases, Operating Systems and
+                            Cloud Computing.</p>
+                    </article>
+                    <article class="band-card poster-card"><span class="mini-label">CONFERENCE POSTER · MAY 2026</span>
+                        <h3>Crop Disease Detection Using ResNet50 & Explainable AI</h3>
+                        <p>Presented at the 19th Agri Asia & Green Pakistan Exhibition and Conference, Lahore.</p><a
+                            href="https://ucp.edu.pk/announcement/agri-asia-expo-2026/" target="_blank"
+                            rel="noopener">Conference coverage ↗</a>
+                    </article>
+                    <article class="band-card activities-card"><span class="mini-label">ACTIVITIES & ACHIEVEMENTS</span>
+                        <ul>
+                            <li><strong>2nd Position</strong> — Harvard Business School × UCP creative and critical
+                                thinking activity; presented research on hallucinations and machine unlearning.</li>
+                            <li><strong>Olympus 2026</strong> — Certificate of Appreciation for Strategic Excellence and
+                                Business Acumen.</li>
+                            <li><strong>Taakra 2026</strong> — Participated in the university-wide event at UCP.</li>
+                        </ul>
+                    </article>
+                </div>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <h3>Intermediate (Pre-Engineering)</h3>
-              <p class="timeline-org">Punjab College Lahore · BISE Lahore</p>
-              <p class="timeline-meta">2022 · 814 / 1100</p>
+        </section>
+        <section class="section" id="work">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2>Projects & publications</h2>
+                    <p>A quick look at some work. Open the links for more details.</p>
+                </div>
+                <div class="work-grid">
+                    <article class="work-card"><span class="tag">AI · FINAL YEAR PROJECT</span>
+                        <h3>Smart Fitao AI</h3>
+                        <p>AI-powered tailoring platform with body measurement, virtual try-on, chatbot and order
+                            tracking. Selected among the top 7 of 120 projects at CUST.</p><a
+                            href="https://www.smartfitaoai.shop/" target="_blank" rel="noopener">Project website ↗</a>
+                        <a href="https://fyp-web-code-deployment.vercel.app/messages" target="_blank"
+                            rel="noopener">Live chatbot ↗</a>
+                    </article>
+                    <article class="work-card"><span class="tag">NLP · DEEP LEARNING</span>
+                        <h3>Speech Emotion Recognition</h3>
+                        <p>CNN-LSTM with attention to classify seven emotions, achieving 98.57% test accuracy.</p><a
+                            href="https://github.com/aliahmad-gif/NLP-Project-FOR-TESS-dataset" target="_blank"
+                            rel="noopener">GitHub repository ↗</a>
+                    </article>
+                    <article class="work-card"><span class="tag">AI · MACHINE LEARNING</span>
+                        <h3>Air Quality Prediction</h3>
+                        <p>Regression models for CO and NO₂ prediction, with R² scores of 0.97 and 0.93.</p><a
+                            href="https://github.com/aliahmad-gif/ProjecT-AI-Robust-Air-Quality-Prediction-Using-Huber-Regression-on-Multi-sensor-Environmental-Data"
+                            target="_blank" rel="noopener">GitHub repository ↗</a>
+                    </article>
+                    <article class="work-card"><span class="tag">MEDICAL AI</span>
+                        <h3>Liver CT Image Analysis</h3>
+                        <p>Team project using Modified U-Net-60 for liver-lesion analysis and CT image processing.</p><a
+                            href="https://ucp.edu.pk/member/dr-m-umair/" target="_blank" rel="noopener">Research
+                            supervisor profile ↗</a>
+                    </article>
+                    <article class="work-card"><span class="tag">PUBLICATION · FIRST AUTHOR</span>
+                        <h3>A Security Framework for Cloud-Enabled IoT and Digital Twin Systems</h3>
+                        <p>Research on layered security for cloud-enabled IoT and digital-twin environments.</p><span
+                            class="muted-note">Journal of Emerging Paradigms in Computing Systems (JEPCS)</span>
+                    </article>
+                    <article class="work-card"><span class="tag">PUBLICATION · SUBMITTED</span>
+                        <h3>Confound-Aware and Reliability-Centered Evaluation of Gait-Based Huntington’s Disease
+                            Classification</h3>
+                        <p>Co-authored research submitted to Biomedical Physics & Engineering Express (IOP).</p>
+                    </article>
+                </div>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <h3>Matriculation</h3>
-              <p class="timeline-org">Hashmi Model High School · BISE Lahore</p>
-              <p class="timeline-meta">2020 · 910 / 1100</p>
+        </section>
+        <section class="section soft" id="experience">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">EXPERIENCE</p>
+                    <h2>Where I’ve worked</h2>
+                </div>
+                <div class="experience-list">
+                    <article class="experience">
+                        <div>
+                            <h3>Research Assistant — Medical AI</h3>
+                            <p>University of Central Punjab · Apr–Dec 2026</p>
+                            <p class="detail">Contributed to a systematic review of liver cancer imaging and a CT
+                                liver-lesion analysis project using Modified U-Net-60.</p><a
+                                href="https://ucp.edu.pk/member/dr-m-umair/" target="_blank" rel="noopener">Supervisor /
+                                faculty profile ↗</a>
+                        </div><time>2026</time>
+                    </article>
+                    <article class="experience">
+                        <div>
+                            <h3>Research Assistant — CENT Lab</h3>
+                            <p>Center for Emerging Network Technologies, UCP · Oct 2025–Sep 2026</p>
+                            <p class="detail">Worked on traffic digital twins, IoT reliability, intrusion detection and
+                                explainable AI; contributed to research publications.</p><a
+                                href="https://sites.google.com/view/cent-lab/" target="_blank" rel="noopener">CENT Lab
+                                ↗</a>
+                        </div><time>2025–26</time>
+                    </article>
+                    <article class="experience">
+                        <div>
+                            <h3>IT Support Intern</h3>
+                            <p>Spectra N POP Global Distribution · Aug–Sep 2025</p>
+                            <p class="detail">Supported system setup, software installation, hardware troubleshooting
+                                and day-to-day lab operations.</p><a href="https://snpdist.com/" target="_blank"
+                                rel="noopener">Company website ↗</a>
+                        </div><time>2025</time>
+                    </article>
+                    <article class="experience">
+                        <div>
+                            <h3>WordPress Developer Intern</h3>
+                            <p>Next Click IT Solutions · Aug–Nov 2024</p>
+                            <p class="detail">Customized WordPress themes and plugins, worked on on-page SEO and
+                                resolved website issues.</p><a href="https://www.nextclickcorp.com.au/" target="_blank"
+                                rel="noopener">Company website ↗</a>
+                        </div><time>2024</time>
+                    </article>
+                </div>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="section reveal">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Experience</h2>
-          <p class="section-kicker">Hands-on work in IT, web development, and cloud foundations.</p>
-        </div>
-        <div class="cards">
-          <article class="card">
-            <div class="card-header">
-              <h3>IT Professional (Intern)</h3>
-              <span class="card-badge">SNP Distribution</span>
+        </section>
+        <section class="section">
+            <div class="container about-grid">
+                <div>
+                    <p class="eyebrow">A LITTLE MORE</p>
+                    <h2>About & skills</h2>
+                    <p class="about-text">I like learning new tools, solving problems and building practical solutions.
+                        I’ve worked across research, AI/ML projects, web development and technical support.</p>
+                </div>
+                <div>
+                    <div class="skills"><span>Python</span><span>Machine Learning</span><span>Computer
+                            Vision</span><span>TensorFlow / Keras</span><span>Explainable AI</span><span>NLP &
+                            LLMs</span><span>HTML & CSS</span><span>WordPress</span><span>Figma</span><span>AWS
+                            Foundations</span><span>Linux & Windows</span><span>API Integration</span></div>
+                </div>
             </div>
-            <p class="card-meta">Aug 2025 – Sep 2025</p>
-            <ul class="card-list">
-              <li>Provided IT support for computer systems, basic networking, and software/hardware troubleshooting.</li>
-              <li>Assisted in documenting IT processes and improving day-to-day reliability for office staff.</li>
-            </ul>
-          </article>
-          <article class="card">
-            <div class="card-header">
-              <h3>Web Development Intern</h3>
-              <span class="card-badge">Next Click Software House</span>
+        </section>
+        <section class="contact" id="contact">
+            <div class="container contact-row">
+                <div>
+                    <p class="eyebrow">CONTACT</p>
+                    <h2>Let’s connect.</h2>
+                    <p>Have an opportunity or project in mind? Feel free to reach out.</p>
+                </div>
+                <div class="contact-list"><a href="mailto:aliahmaddev61@gmail.com">aliahmaddev61@gmail.com ↗</a><a
+                        href="tel:+923046161128">+92 304 6161128</a><a
+                        href="https://www.linkedin.com/in/ali-ahmad-91a7972a2" target="_blank" rel="noopener">LinkedIn
+                        ↗</a><a href="https://github.com/aliahmad-gif" target="_blank" rel="noopener">GitHub ↗</a></div>
             </div>
-            <p class="card-meta">Aug 2024 – Nov 2024</p>
-            <ul class="card-list">
-              <li>Worked on WordPress websites including theme customization and content updates.</li>
-              <li>Supported on-page SEO tasks and basic performance improvements.</li>
-              <li>Collaborated on UI/UX decisions to improve user flows and layouts.</li>
-            </ul>
-          </article>
-          <article class="card">
-            <div class="card-header">
-              <h3>Cloud Foundations Trainee</h3>
-              <span class="card-badge">AWS Academy</span>
-            </div>
-            <p class="card-meta">Feb 2025 – Jun 2025 · 4 months</p>
-            <ul class="card-list">
-              <li>Completed AWS Academy Cloud Foundations training, covering core AWS services and cloud concepts.</li>
-              <li>Developed an understanding of cloud security, scalability, and cost models.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">© <span id="year"></span> Ali Ahmad · Lahore, Pakistan</div>
+    </footer>
+    <a class="back-to-top" href="#home" aria-label="Back to top" title="Back to top">↑</a>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
 
-    <section id="projects" class="section reveal">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Highlighted Academic Work</h2>
-          <p class="section-kicker">Based on BSCS coursework and final year project.</p>
-        </div>
-        <div class="cards cards-projects">
-          <article class="card">
-            <div class="card-header">
-              <h3>Final Year Project (FYP)</h3>
-              <span class="card-badge">CSSE4173</span>
-            </div>
-            <p class="card-meta">In progress</p>
-            <p class="card-text">
-              Final year project focused on applying software engineering practices to a real-world problem,
-              including requirements analysis, design, implementation, and evaluation.
-            </p>
-          </article>
-          <article class="card">
-            <div class="card-header">
-              <h3>Data Structures & Algorithms Labs</h3>
-              <span class="card-badge">CSCP2033 / CSCP2031</span>
-            </div>
-            <p class="card-text">
-              Implemented classic data structures and algorithms with an emphasis on efficiency, complexity analysis,
-              and clean code practices.
-            </p>
-          </article>
-          <article class="card">
-            <div class="card-header">
-              <h3>Web Application Development</h3>
-              <span class="card-badge">CSSE3143</span>
-            </div>
-            <p class="card-text">
-              Built web applications combining front-end UI and back-end logic, with attention to usability and
-              maintainability.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-alt reveal">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Skills</h2>
-          <p class="section-kicker">Blending theory, practice, and people skills.</p>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h4>Development & Engineering</h4>
-            <ul>
-              <li>Software Engineering & Application Development</li>
-              <li>Web Application Development</li>
-              <li>Backend Systems & Database Management</li>
-              <li>Data Structures, Algorithms & Problem Solving</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h4>AI & Computing</h4>
-            <ul>
-              <li>Artificial Intelligence, NLP & Numerical Computing</li>
-              <li>AI Fundamentals & Prompt Engineering</li>
-              <li>Operating Systems, Networks & Cloud Computing</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h4>Tools & Platforms</h4>
-            <ul>
-              <li>WordPress, SEO, UI/UX Basics</li>
-              <li>Cloud Computing (AWS Academy)</li>
-              <li>Windows, Basic Linux</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h4>Professional</h4>
-            <ul>
-              <li>Technical Documentation & Reporting</li>
-              <li>Design Thinking & Problem Solving</li>
-              <li>Teamwork, Communication & Time Management</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="certifications" class="section reveal">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Certifications</h2>
-          <p class="section-kicker">Credible learning from industry-recognized platforms.</p>
-        </div>
-        <div class="certs-grid">
-          <article class="cert-card">
-            <h4>Generative AI: Prompt Engineering Basics</h4>
-            <p class="cert-org">IBM · Coursera</p>
-            <p class="cert-date">Apr 2025</p>
-          </article>
-          <article class="cert-card">
-            <h4>Design Thinking for Innovation</h4>
-            <p class="cert-org">BCG · Coursera</p>
-            <p class="cert-date">Mar 2025</p>
-          </article>
-          <article class="cert-card">
-            <h4>How to Write a Research Paper</h4>
-            <p class="cert-org">Higher Education Commission, Pakistan</p>
-            <p class="cert-date">Feb 2025</p>
-          </article>
-          <article class="cert-card">
-            <h4>AI For Everyone</h4>
-            <p class="cert-org">DeepLearning.AI · Coursera</p>
-            <p class="cert-date">Jan 2025</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-contact reveal">
-      <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <div class="contact-box">
-          <p class="contact-name">Ali Ahmad</p>
-          <p>Lahore, Pakistan</p>
-          <ul class="contact-links">
-            <li><a href="mailto:aliahmaddev61@gmail.com">aliahmaddev61@gmail.com</a></li>
-            <li><a href="tel:+923046161128">+92 304 6161128</a></li>
-          </ul>
-          <a href="mailto:aliahmaddev61@gmail.com" class="btn btn-primary">Email Me</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>© <span id="year"></span> Ali Ahmad. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    document.querySelector('.nav-toggle').addEventListener('click', function() {
-      document.querySelector('.nav-links').classList.toggle('open');
-    });
-
-    // Scroll reveal animations
-    const reveals = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.15
-    });
-
-    reveals.forEach(el => observer.observe(el));
-  </script>
+        const backToTop = document.querySelector('.back-to-top');
+        window.addEventListener('scroll', () => {
+            backToTop.classList.toggle('is-visible', window.scrollY > 300);
+        });
+    </script>
 </body>
+
 </html>
